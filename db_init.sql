@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS vehiculos_qr;
+USE vehiculos_qr;
+CREATE TABLE IF NOT EXISTS vehiculos (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    marca VARCHAR(50) NOT NULL,
+    modelo VARCHAR(50) NOT NULL,
+    anio INT NOT NULL,
+    color VARCHAR(30) NOT NULL,
+    vin VARCHAR(50) UNIQUE NOT NULL,
+    qr_code TEXT NOT NULL
+);
